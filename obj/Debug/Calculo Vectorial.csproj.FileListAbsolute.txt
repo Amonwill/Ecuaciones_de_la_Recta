@@ -1,0 +1,8 @@
+E:\William\Universidad\semestre 2\Calculo vectorial\Calculo Vectorial\obj\Debug\Calculo Vectorial.csproj.AssemblyReference.cache
+E:\William\Universidad\semestre 2\Calculo vectorial\Calculo Vectorial\obj\Debug\Calculo Vectorial.csproj.CoreCompileInputs.cache
+E:\William\Universidad\semestre 2\Calculo vectorial\Calculo Vectorial\bin\Debug\Calculo Vectorial.exe.config
+E:\William\Universidad\semestre 2\Calculo vectorial\Calculo Vectorial\bin\Debug\Calculo Vectorial.exe
+E:\William\Universidad\semestre 2\Calculo vectorial\Calculo Vectorial\bin\Debug\Calculo Vectorial.pdb
+E:\William\Universidad\semestre 2\Calculo vectorial\Calculo Vectorial\obj\Debug\Calculo Vectorial.exe
+E:\William\Universidad\semestre 2\Calculo vectorial\Calculo Vectorial\obj\Debug\Calculo Vectorial.pdb
+E:\William\Universidad\semestre 2\Calculo vectorial\Calculo Vectorial\obj\Debug\Calculo Vectorial.exe.config
